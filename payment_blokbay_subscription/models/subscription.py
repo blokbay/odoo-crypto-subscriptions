@@ -7,7 +7,7 @@ from markupsafe import Markup
 from odoo import _, api, fields, models
 from odoo.exceptions import UserError
 
-from . import schedule
+from . import blokbay_status, schedule
 
 _logger = logging.getLogger(__name__)
 
@@ -280,6 +280,9 @@ class BlokbaySubscription(models.Model):
     def _portal_renewal_text(self, doc):
         return _("Renewal %(name)s is waiting for payment: %(amount)s.", name=doc.name, amount=self._money(self._amount_due(doc), doc.currency_id))
 
+    def _portal_coin_note(self):
+        return blokbay_status.only_my_coins(self.env, _("Pay in crypto (USDT, USDC, ETH, BTC or SOL) from your wallet or an exchange. Every click opens a new payment page."))
+
     @staticmethod
     def _money(amount, currency):
         decimals = currency.decimal_places if currency else 2
@@ -293,7 +296,7 @@ class BlokbaySubscription(models.Model):
         product = self.product_id.with_context(lang=self.env.lang).display_name
         if kind == 'renewal':
             subject = _("%(product)s: your renewal is ready", product=product)
-            text = _("The next payment of your subscription %(name)s (%(product)s) is due on %(date)s: %(amount)s. Pay in crypto (USDT, USDC, ETH, BTC or SOL) from your wallet or an exchange.", name=self.name, product=product, date=due, amount=amount)
+            text = blokbay_status.only_my_coins(self.env, _("The next payment of your subscription %(name)s (%(product)s) is due on %(date)s: %(amount)s. Pay in crypto (USDT, USDC, ETH, BTC or SOL) from your wallet or an exchange.", name=self.name, product=product, date=due, amount=amount))
         elif kind == 'reminder':
             subject = _("%(product)s: payment reminder", product=product)
             text = _("The payment of your subscription %(name)s (%(product)s), due on %(date)s, has not arrived yet: %(amount)s.", name=self.name, product=product, date=due, amount=amount)

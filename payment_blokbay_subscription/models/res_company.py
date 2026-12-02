@@ -2,7 +2,7 @@
 from odoo import _, api, fields, models
 from odoo.exceptions import ValidationError
 
-from . import schedule
+from . import blokbay_status, schedule
 
 
 class ResCompany(models.Model):
@@ -16,6 +16,17 @@ class ResCompany(models.Model):
                                             help="Comma-separated, for example 0,3. Only days before the suspension count.")
     blokbay_sub_grace_days = fields.Integer(string="Suspend after (days)", default=7, help="Days after the due date.")
     blokbay_sub_expire_days = fields.Integer(string="Expire after (days)", default=14, help="Days after the suspension.")
+
+    blokbay_sub_status_html = fields.Html(string="Status", compute='_compute_blokbay_sub_status', sanitize=False, groups='sales_team.group_sale_manager,base.group_system')
+
+    @api.depends_context('uid', 'lang', 'company')
+    def _compute_blokbay_sub_status(self):
+        html = blokbay_status.status_html(self.env) if self.env.user.has_group('sales_team.group_sale_manager') or self.env.is_superuser() else False
+        for company in self:
+            company.blokbay_sub_status_html = html
+
+    def action_blokbay_open_provider(self):
+        return blokbay_status.open_provider(self.env)
 
     @api.constrains('blokbay_sub_invoice_days', 'blokbay_sub_grace_days', 'blokbay_sub_expire_days', 'blokbay_sub_reminder_days')
     def _check_blokbay_sub(self):

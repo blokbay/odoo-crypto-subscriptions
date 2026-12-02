@@ -75,7 +75,7 @@
                     <div t-if="renewal" class="mt-3 p-3 border rounded">
                         <p class="mb-2 fw-bold" t-out="sub._portal_renewal_text(renewal)"/>
                         <a class="btn btn-primary" t-att-href="'/my/crypto-subscriptions/%s/pay?access_token=%s' % (sub.id, sub._portal_ensure_token())">Pay now</a>
-                        <p class="small text-muted mt-2 mb-0">Pay in crypto (USDT, USDC, ETH, BTC or SOL) from your wallet or an exchange. Every click opens a new payment page.</p>
+                        <p class="small text-muted mt-2 mb-0" t-out="sub._portal_coin_note()"/>
                     </div>
                     <form t-if="sub.state in ('active', 'suspended')" class="mt-4" method="post" t-attf-action="/my/crypto-subscriptions/#{sub.id}/cancel">
                         <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>

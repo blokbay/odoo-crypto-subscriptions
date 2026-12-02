@@ -174,3 +174,17 @@ class TestCryptoSubscription(PaymentCommon):
         other = self.env['res.partner'].create({'name': 'Other'})
         portal_user = self.env['res.users'].create({'name': 'P', 'login': 'odx_portal', 'partner_id': other.id, 'groups_id': [(6, 0, [self.env.ref('base.group_portal').id])]})
         self.assertFalse(self.env['blokbay.subscription'].with_user(portal_user).search([]))
+
+    def test_status_panel_and_coin_note(self):
+        """ The status of the account is shown (no key, no connection of its own) and the coins follow the Blokbay account. """
+        provider = self.provider
+        provider.write({'state': 'disabled', 'blokbay_secret_key': False})
+        html = self.env.company.blokbay_sub_status_html
+        self.assertIn('id="blokbay-connect-shared"', html)
+        self.assertNotIn('id="blokbay-status"', html)
+        self.assertNotIn('blokbay-connect-button', html)
+        action = self.env.company.action_blokbay_open_provider()
+        self.assertEqual((action['res_model'], action['res_id']), ('payment.provider', provider.id))
+        provider.blokbay_coins = '["USDC", "USDT", "ETH"]'
+        sub = self.env['blokbay.subscription'].new({})
+        self.assertIn('(USDT, USDC, ETH)', sub._portal_coin_note())
