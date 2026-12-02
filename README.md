@@ -1,4 +1,4 @@
-# Blokbay Crypto Subscriptions for Odoo 17 and 18: recurring payments in USDT, USDC, Bitcoin, ETH and SOL with a Pay now link at each renewal. 1% fee.
+# Blokbay Crypto Subscriptions – Decentralized USDT & USDC Payments for Odoo
 
 > **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
 
