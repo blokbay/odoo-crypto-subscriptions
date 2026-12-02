@@ -64,6 +64,12 @@ msgid "Active"
 msgstr "有效"
 
 #. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Add your wallet"
+msgstr "添加你的钱包"
+
+#. module: payment_blokbay_subscription
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__amount_display
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
 msgid "Amount"
@@ -78,6 +84,24 @@ msgstr "附件数量"
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__anchor
 msgid "Billing Day"
 msgstr "计费日"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Blokbay"
+msgstr "Blokbay"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "暂时无法连接 Blokbay，因此无法显示状态。请一分钟后刷新此页面。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay 不接受已保存的私密密钥（已被替换或输入有误）：无法创建付款。"
 
 #. module: payment_blokbay_subscription
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
@@ -137,6 +161,18 @@ msgid "Completed"
 msgstr "已完成"
 
 #. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Connect your Blokbay account in the Blokbay payment provider (one click): this module uses its keys."
+msgstr "请在 Blokbay 支付提供商中连接您的 Blokbay 账户（一键完成）：此模块使用其密钥。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Connected: the API keys are valid."
+msgstr "已连接：API 密钥有效。"
+
+#. module: payment_blokbay_subscription
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
 msgid "Create renewal now"
 msgstr "立即创建续订"
@@ -162,6 +198,7 @@ msgstr "创建日期"
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_account_move__blokbay_subscription_id
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_product_product__blokbay_sub_period
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_product_template__blokbay_sub_period
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_sale_order__blokbay_subscription_ids
 msgid "Crypto Subscription"
 msgstr "加密货币订阅"
 
@@ -177,7 +214,6 @@ msgstr "加密货币订阅设置"
 #: code:addons/payment_blokbay_subscription/models/sale_order.py:0
 #: model:ir.actions.act_window,name:payment_blokbay_subscription.action_blokbay_subscriptions
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_sale_order__blokbay_subscription_count
-#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_sale_order__blokbay_subscription_ids
 #: model:ir.ui.menu,name:payment_blokbay_subscription.menu_blokbay_sub_settings
 #: model:ir.ui.menu,name:payment_blokbay_subscription.menu_blokbay_subscriptions
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.sale_order_form_blokbay_sub
@@ -342,6 +378,18 @@ msgstr "上次更新日期"
 
 #. module: payment_blokbay_subscription
 #. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Last payment received: %(amount)s %(currency)s on %(date)s."
+msgstr "最近收到的付款：%(amount)s %(currency)s，%(date)s。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Make a 1 USD test payment"
+msgstr "做一笔 1 USD 的测试付款"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
 #: code:addons/payment_blokbay_subscription/models/subscription.py:0
 msgid "Manage your subscription"
 msgstr "管理您的订阅"
@@ -383,6 +431,24 @@ msgstr "下次付款"
 #: model_terms:ir.actions.act_window,help:payment_blokbay_subscription.action_blokbay_subscriptions
 msgid "No crypto subscriptions yet"
 msgstr "还没有加密货币订阅"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "此网站尚未收到任何付款通知。请从 Blokbay 控制面板发送测试事件，然后刷新此页面。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "尚未收到付款。请做一笔 1 USD 的真实测试付款，看着它到达你的钱包。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "尚未设置钱包地址：在你添加收款地址之前，客户无法付款。"
 
 #. module: payment_blokbay_subscription
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_needaction_counter
@@ -433,9 +499,9 @@ msgid "Open Renewal Order"
 msgstr "未支付的续订订单"
 
 #. module: payment_blokbay_subscription
-#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__sale_line_id
-msgid "Sales Order Line"
-msgstr "销售订单明细"
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.res_company_blokbay_sub_form
+msgid "Open the Blokbay payment provider"
+msgstr "打开 Blokbay 支付提供商"
 
 #. module: payment_blokbay_subscription
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__sale_order_id
@@ -443,7 +509,8 @@ msgid "Origin Order"
 msgstr "来源订单"
 
 #. module: payment_blokbay_subscription
-#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
 msgid "Pay in crypto (USDT, USDC, ETH, BTC or SOL) from your wallet or an exchange. Every click opens a new payment page."
 msgstr "使用加密货币（USDT、USDC、ETH、BTC 或 SOL）从您的钱包或交易所付款。每次点击都会打开新的付款页面。"
 
@@ -469,6 +536,24 @@ msgstr "用加密货币支付续订"
 #: model:ir.model,name:payment_blokbay_subscription.model_payment_transaction
 msgid "Payment Transaction"
 msgstr "付款交易"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "付款通知尚未设置：Blokbay 不知道此网站的地址，因此只有客户返回时才会确认付款。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "付款通知发送到了另一个网站（%s），而不是本网站。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Payment notifications work: last event received on %s."
+msgstr "付款通知正常：最近一次事件接收于 %s。"
 
 #. module: payment_blokbay_subscription
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__payments
@@ -608,6 +693,11 @@ msgid "Sales Order"
 msgstr "销售订单"
 
 #. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__sale_line_id
+msgid "Sales Order Line"
+msgstr "销售订单明细"
+
+#. module: payment_blokbay_subscription
 #: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__res_company__blokbay_sub_document__order
 msgid "Sales order"
 msgstr "销售订单"
@@ -616,6 +706,12 @@ msgstr "销售订单"
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__access_token
 msgid "Security Token"
 msgstr "安全令牌"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Send a test event"
+msgstr "发送测试事件"
 
 #. module: payment_blokbay_subscription
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
@@ -639,6 +735,9 @@ msgid "State"
 msgstr "状态"
 
 #. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_res_company__blokbay_sub_status_html
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
 msgid "Status"
@@ -705,6 +804,12 @@ msgid "There is nothing to pay for this subscription."
 msgstr "此订阅没有需要支付的款项。"
 
 #. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "This module uses the keys and the webhook of the Blokbay payment provider: connect or reconnect your account there (one click), once for all."
+msgstr "此模块使用 Blokbay 支付提供商的密钥和 webhook：请在那里连接或重新连接您的账户（一键完成），一次即可适用于所有模块。"
+
+#. module: payment_blokbay_subscription
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__price_unit
 msgid "Unit Price"
 msgstr "单价"
@@ -713,6 +818,12 @@ msgstr "单价"
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
 msgid "Waiting for payment"
 msgstr "等待付款"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Wallet set: your customers can pay with %s."
+msgstr "钱包已设置：你的客户可以使用 %s 付款。"
 
 #. module: payment_blokbay_subscription
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__website_message_ids

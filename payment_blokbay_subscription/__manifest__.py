@@ -1,7 +1,7 @@
 # License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0).
 {
     'name': "Crypto Subscriptions",
-    'version': '18.0.1.0.0',
+    'version': '18.0.1.1.0',
     'category': 'Sales/Sales',
     'summary': "Blokbay crypto subscriptions (USDT, USDC): weekly, monthly or yearly renewals paid in crypto with a Pay now link, reminders, grace period and customer portal. No automatic charges, funds go straight to your wallet.",
     'description': " ",

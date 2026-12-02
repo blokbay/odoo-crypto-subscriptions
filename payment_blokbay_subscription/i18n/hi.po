@@ -64,6 +64,12 @@ msgid "Active"
 msgstr "सक्रिय"
 
 #. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Add your wallet"
+msgstr "अपना वॉलेट जोड़ें"
+
+#. module: payment_blokbay_subscription
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__amount_display
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
 msgid "Amount"
@@ -78,6 +84,24 @@ msgstr "अटैचमेंट काउंट"
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__anchor
 msgid "Billing Day"
 msgstr "बिलिंग दिन"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Blokbay"
+msgstr "Blokbay"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "अभी Blokbay से संपर्क नहीं हो पा रहा, इसलिए स्थिति नहीं दिखाई जा सकती। एक मिनट बाद यह पेज फिर लोड करें।"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay सहेजी गई गुप्त कुंजी स्वीकार नहीं करता (वह बदल दी गई है या गलत लिखी गई है): भुगतान नहीं बनाए जा सकते।"
 
 #. module: payment_blokbay_subscription
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
@@ -137,6 +161,18 @@ msgid "Completed"
 msgstr "पूर्ण"
 
 #. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Connect your Blokbay account in the Blokbay payment provider (one click): this module uses its keys."
+msgstr "अपना Blokbay खाता Blokbay भुगतान प्रदाता में कनेक्ट करें (एक क्लिक में): यह मॉड्यूल उसकी कुंजियों का उपयोग करता है।"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Connected: the API keys are valid."
+msgstr "जुड़ा हुआ: API कुंजियां मान्य हैं।"
+
+#. module: payment_blokbay_subscription
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
 msgid "Create renewal now"
 msgstr "अभी नवीनीकरण बनाएं"
@@ -162,6 +198,7 @@ msgstr "इस तारीख को बनाया गया"
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_account_move__blokbay_subscription_id
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_product_product__blokbay_sub_period
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_product_template__blokbay_sub_period
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_sale_order__blokbay_subscription_ids
 msgid "Crypto Subscription"
 msgstr "क्रिप्टो सब्सक्रिप्शन"
 
@@ -177,7 +214,6 @@ msgstr "क्रिप्टो सब्सक्रिप्शन सेट�
 #: code:addons/payment_blokbay_subscription/models/sale_order.py:0
 #: model:ir.actions.act_window,name:payment_blokbay_subscription.action_blokbay_subscriptions
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_sale_order__blokbay_subscription_count
-#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_sale_order__blokbay_subscription_ids
 #: model:ir.ui.menu,name:payment_blokbay_subscription.menu_blokbay_sub_settings
 #: model:ir.ui.menu,name:payment_blokbay_subscription.menu_blokbay_subscriptions
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.sale_order_form_blokbay_sub
@@ -342,6 +378,18 @@ msgstr "आखिरी बार अपडेट हुआ"
 
 #. module: payment_blokbay_subscription
 #. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Last payment received: %(amount)s %(currency)s on %(date)s."
+msgstr "आखिरी प्राप्त भुगतान: %(amount)s %(currency)s, %(date)s को।"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Make a 1 USD test payment"
+msgstr "1 USD का परीक्षण भुगतान करें"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
 #: code:addons/payment_blokbay_subscription/models/subscription.py:0
 msgid "Manage your subscription"
 msgstr "अपना सब्सक्रिप्शन प्रबंधित करें"
@@ -383,6 +431,24 @@ msgstr "अगला भुगतान"
 #: model_terms:ir.actions.act_window,help:payment_blokbay_subscription.action_blokbay_subscriptions
 msgid "No crypto subscriptions yet"
 msgstr "अभी कोई क्रिप्टो सब्सक्रिप्शन नहीं"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "इस साइट पर अभी तक कोई भुगतान सूचना नहीं पहुंची। अपने Blokbay डैशबोर्ड से एक परीक्षण इवेंट भेजें और यह पेज फिर लोड करें।"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "अभी तक कोई भुगतान नहीं मिला। 1 USD का असली परीक्षण भुगतान करें और उसे अपने वॉलेट में आते देखें।"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "अभी कोई वॉलेट पता नहीं है: जब तक आप वह पता नहीं जोड़ते जहां आपको भुगतान चाहिए, ग्राहक भुगतान नहीं कर सकते।"
 
 #. module: payment_blokbay_subscription
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_needaction_counter
@@ -433,9 +499,9 @@ msgid "Open Renewal Order"
 msgstr "खुला नवीनीकरण ऑर्डर"
 
 #. module: payment_blokbay_subscription
-#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__sale_line_id
-msgid "Sales Order Line"
-msgstr "बिक्री आदेश पंक्ति"
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.res_company_blokbay_sub_form
+msgid "Open the Blokbay payment provider"
+msgstr "Blokbay भुगतान प्रदाता खोलें"
 
 #. module: payment_blokbay_subscription
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__sale_order_id
@@ -443,7 +509,8 @@ msgid "Origin Order"
 msgstr "मूल ऑर्डर"
 
 #. module: payment_blokbay_subscription
-#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
 msgid "Pay in crypto (USDT, USDC, ETH, BTC or SOL) from your wallet or an exchange. Every click opens a new payment page."
 msgstr "अपने वॉलेट या किसी एक्सचेंज से क्रिप्टो (USDT, USDC, ETH, BTC या SOL) में भुगतान करें। हर क्लिक एक नया भुगतान पेज खोलता है।"
 
@@ -469,6 +536,24 @@ msgstr "नवीनीकरण क्रिप्टो में चुका
 #: model:ir.model,name:payment_blokbay_subscription.model_payment_transaction
 msgid "Payment Transaction"
 msgstr "पेमेंट ट्रांज़ैक्शन"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "भुगतान सूचनाएं सेट नहीं हैं: Blokbay को इस साइट का पता नहीं मालूम, इसलिए भुगतान की पुष्टि तभी होती है जब ग्राहक वापस आता है।"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "भुगतान सूचनाएं किसी दूसरी साइट (%s) पर जा रही हैं, इस साइट पर नहीं।"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Payment notifications work: last event received on %s."
+msgstr "भुगतान सूचनाएं काम कर रही हैं: आखिरी इवेंट %s को मिला।"
 
 #. module: payment_blokbay_subscription
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__payments
@@ -608,6 +693,11 @@ msgid "Sales Order"
 msgstr "सेल्स ऑर्डर"
 
 #. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__sale_line_id
+msgid "Sales Order Line"
+msgstr "बिक्री आदेश पंक्ति"
+
+#. module: payment_blokbay_subscription
 #: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__res_company__blokbay_sub_document__order
 msgid "Sales order"
 msgstr "सेल्स ऑर्डर"
@@ -616,6 +706,12 @@ msgstr "सेल्स ऑर्डर"
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__access_token
 msgid "Security Token"
 msgstr "सिक्योरिटी टोकन"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Send a test event"
+msgstr "परीक्षण इवेंट भेजें"
 
 #. module: payment_blokbay_subscription
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
@@ -639,6 +735,9 @@ msgid "State"
 msgstr "स्थिति"
 
 #. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_res_company__blokbay_sub_status_html
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
 msgid "Status"
@@ -705,6 +804,12 @@ msgid "There is nothing to pay for this subscription."
 msgstr "इस सब्सक्रिप्शन के लिए कुछ भी चुकाना नहीं है।"
 
 #. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "This module uses the keys and the webhook of the Blokbay payment provider: connect or reconnect your account there (one click), once for all."
+msgstr "यह मॉड्यूल Blokbay भुगतान प्रदाता की कुंजियों और webhook का उपयोग करता है: अपना खाता वहीं (एक क्लिक में) कनेक्ट या दोबारा कनेक्ट करें, सभी के लिए एक बार।"
+
+#. module: payment_blokbay_subscription
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__price_unit
 msgid "Unit Price"
 msgstr "यूनिट प्राइस"
@@ -713,6 +818,12 @@ msgstr "यूनिट प्राइस"
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
 msgid "Waiting for payment"
 msgstr "भुगतान की प्रतीक्षा"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/blokbay_status.py:0
+msgid "Wallet set: your customers can pay with %s."
+msgstr "वॉलेट सेट है: आपके ग्राहक %s से भुगतान कर सकते हैं।"
 
 #. module: payment_blokbay_subscription
 #: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__website_message_ids

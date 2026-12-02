@@ -116,6 +116,10 @@
             <form>
                 <sheet>
                     <div class="oe_title"><h1><field name="name" readonly="1"/></h1></div>
+                    <div id="blokbay-connect-box" class="mb-3" groups="sales_team.group_sale_manager">
+                        <field name="blokbay_sub_status_html" nolabel="1" readonly="1"/>
+                        <button name="action_blokbay_open_provider" type="object" class="btn-primary" id="blokbay-connect-open" string="Open the Blokbay payment provider"/>
+                    </div>
                     <group string="Crypto subscriptions (Blokbay)">
                         <field name="blokbay_sub_document"/>
                         <field name="blokbay_sub_invoice_days"/>
