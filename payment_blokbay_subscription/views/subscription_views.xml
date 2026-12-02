@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <record id="blokbay_subscription_list" model="ir.ui.view">
+        <field name="name">blokbay.subscription.list</field>
+        <field name="model">blokbay.subscription</field>
+        <field name="arch" type="xml">
+            <list decoration-danger="state == 'suspended'" decoration-muted="state in ('cancelled', 'expired', 'done')">
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="product_id"/>
+                <field name="amount_display"/>
+                <field name="payments"/>
+                <field name="length"/>
+                <field name="next_date"/>
+                <field name="renewal_move_id" optional="show"/>
+                <field name="renewal_order_id" optional="hide"/>
+                <field name="state" widget="badge" decoration-success="state == 'active'" decoration-warning="state == 'pending_cancel'" decoration-danger="state == 'suspended'"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="blokbay_subscription_form" model="ir.ui.view">
+        <field name="name">blokbay.subscription.form</field>
+        <field name="model">blokbay.subscription</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_renew_now" type="object" string="Create renewal now" invisible="state not in ('active', 'suspended') or renewal_move_id or renewal_order_id"/>
+                    <button name="action_send_reminder" type="object" string="Send reminder" invisible="not renewal_move_id and not renewal_order_id"/>
+                    <button name="action_reactivate" type="object" string="Reactivate" invisible="state in ('active', 'done')"/>
+                    <button name="action_cancel" type="object" string="Cancel" invisible="state in ('cancelled', 'expired', 'done')" confirm="Cancel this subscription? The open renewal is cancelled too."/>
+                    <field name="state" widget="statusbar" statusbar_visible="active,suspended,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="partner_id"/>
+                            <field name="product_id"/>
+                            <field name="quantity"/>
+                            <field name="price_unit"/>
+                            <field name="tax_ids" widget="many2many_tags"/>
+                            <field name="currency_id"/>
+                        </group>
+                        <group>
+                            <field name="period"/>
+                            <field name="length"/>
+                            <field name="payments"/>
+                            <field name="start_date"/>
+                            <field name="next_date"/>
+                            <field name="suspended_date" invisible="not suspended_date"/>
+                            <field name="sale_order_id"/>
+                            <field name="renewal_move_id" invisible="not renewal_move_id"/>
+                            <field name="renewal_order_id" invisible="not renewal_order_id"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Renewal invoices" name="invoices">
+                            <field name="move_ids" readonly="1">
+                                <list><field name="name"/><field name="invoice_date"/><field name="amount_total"/><field name="payment_state" widget="badge"/><field name="state"/></list>
+                            </field>
+                        </page>
+                        <page string="Renewal orders" name="orders" invisible="not order_ids">
+                            <field name="order_ids" readonly="1">
+                                <list><field name="name"/><field name="date_order"/><field name="amount_total"/><field name="state"/></list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+    <record id="blokbay_subscription_search" model="ir.ui.view">
+        <field name="name">blokbay.subscription.search</field>
+        <field name="model">blokbay.subscription</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="product_id"/>
+                <filter name="live" string="Running" domain="[('state', 'in', ('active', 'suspended', 'pending_cancel'))]"/>
+                <filter name="to_pay" string="Waiting for payment" domain="['|', ('renewal_move_id', '!=', False), ('renewal_order_id', '!=', False)]"/>
+                <filter name="suspended" string="Suspended" domain="[('state', '=', 'suspended')]"/>
+                <group expand="0" string="Group By">
+                    <filter name="by_state" string="Status" context="{'group_by': 'state'}"/>
+                    <filter name="by_product" string="Product" context="{'group_by': 'product_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_blokbay_subscriptions" model="ir.actions.act_window">
+        <field name="name">Crypto Subscriptions</field>
+        <field name="res_model">blokbay.subscription</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'search_default_live': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No crypto subscriptions yet</p>
+            <p>Choose a period (week, month or year) in the Sales tab of a product: each confirmed order with that product starts a subscription.</p>
+        </field>
+    </record>
+
+    <record id="res_company_blokbay_sub_form" model="ir.ui.view">
+        <field name="name">res.company.form.blokbay.subscription</field>
+        <field name="model">res.company</field>
+        <field name="priority">99</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name" readonly="1"/></h1></div>
+                    <group string="Crypto subscriptions (Blokbay)">
+                        <field name="blokbay_sub_document"/>
+                        <field name="blokbay_sub_invoice_days"/>
+                        <field name="blokbay_sub_reminder_days"/>
+                        <field name="blokbay_sub_grace_days"/>
+                        <field name="blokbay_sub_expire_days"/>
+                    </group>
+                    <p class="text-muted">Renewals are checked once a day. Each email has a Pay now link that always opens a valid Blokbay payment page.</p>
+                    <p class="text-muted">Payments use the keys and the webhook of the Blokbay payment provider: no other webhook is needed.</p>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_blokbay_sub_settings" model="ir.actions.server">
+        <field name="name">Crypto Subscription Settings</field>
+        <field name="model_id" ref="base.model_res_company"/>
+        <field name="state">code</field>
+        <field name="code">action = env['res.company'].action_blokbay_sub_settings()</field>
+    </record>
+
+    <menuitem id="menu_blokbay_subscriptions" name="Crypto Subscriptions" parent="sale.sale_order_menu" action="action_blokbay_subscriptions" sequence="40"/>
+    <menuitem id="menu_blokbay_sub_settings" name="Crypto Subscriptions" parent="sale.menu_sale_config" action="action_blokbay_sub_settings" sequence="90" groups="sales_team.group_sale_manager"/>
+
+    <record id="sale_order_form_blokbay_sub" model="ir.ui.view">
+        <field name="name">sale.order.form.blokbay.subscription</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="action_view_blokbay_subscriptions" type="object" class="oe_stat_button" icon="fa-refresh" invisible="blokbay_subscription_count == 0">
+                    <field name="blokbay_subscription_count" widget="statinfo" string="Crypto Subscriptions"/>
+                </button>
+            </div>
+        </field>
+    </record>
+</odoo>
