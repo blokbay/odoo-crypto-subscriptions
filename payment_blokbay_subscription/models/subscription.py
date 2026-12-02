@@ -89,7 +89,7 @@ class BlokbaySubscription(models.Model):
         move, order = self.renewal_move_id, self.renewal_order_id
         if move and move.state == 'posted' and move.payment_state not in ('paid', 'in_payment', 'reversed'):
             return move
-        if order and order.state in ('draft', 'sent'):
+        if order and (order.state in ('draft', 'sent') or (order.state == 'sale' and not self._order_paid(order))):
             return order
         return False
 
@@ -98,6 +98,14 @@ class BlokbaySubscription(models.Model):
             return doc.amount_residual
         return doc.amount_total - sum(doc.transaction_ids.filtered(lambda t: t.state == 'done').mapped('amount'))
 
+    def _order_paid(self, order):
+        """ A confirmed order is not a paid order: the done transactions must cover its total, or its invoices must be paid. """
+        if order.currency_id.compare_amounts(self._amount_due(order), 0) <= 0:
+            return True
+        invoices = order.invoice_ids.filtered(lambda m: m.move_type == 'out_invoice' and m.state == 'posted')
+        return bool(invoices) and all(m.payment_state in ('paid', 'in_payment') for m in invoices) \
+            and order.currency_id.compare_amounts(sum(invoices.mapped('amount_total')), order.amount_total) >= 0
+
     def _create_renewal(self, today):
         self.ensure_one()
         line = {'product_id': self.product_id.id, 'name': '%s - %s' % (self.product_id.display_name, self.name), 'price_unit': self.price_unit}
@@ -105,6 +113,8 @@ class BlokbaySubscription(models.Model):
             order = self.env['sale.order'].sudo().with_company(self.company_id).create({
                 'partner_id': self.partner_id.id, 'company_id': self.company_id.id, 'origin': self.name,
                 'blokbay_subscription_id': self.id,
+                # The renewal is confirmed by its payment, never by a signature alone.
+                'require_signature': False, 'require_payment': True,
                 'order_line': [(0, 0, dict(line, product_uom_qty=self.quantity, tax_id=[(6, 0, self.tax_ids.ids)]))],
             })
             if order.currency_id != self.currency_id:
@@ -181,7 +191,7 @@ class BlokbaySubscription(models.Model):
             move, order = sub.renewal_move_id, sub.renewal_order_id
             if move and move.state == 'posted' and move.payment_state in ('paid', 'in_payment'):
                 sub._register_payment(move)
-            elif order and order.state == 'sale':
+            elif order and order.state == 'sale' and sub._order_paid(order):
                 sub._register_payment(order)
 
     # === Payments === #

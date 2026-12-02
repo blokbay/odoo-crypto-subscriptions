@@ -167,6 +167,24 @@ class TestCryptoSubscription(PaymentCommon):
         sub._run_one(date(2027, 3, 29))
         self.assertEqual((sub.payments, sub.next_date), (3, date(2027, 4, 30)))
 
+    def test_confirmed_order_not_paid(self):
+        """ A renewal order confirmed without payment (by hand or by signature) is not a payment: the period does not move. """
+        self.env.company.blokbay_sub_document = 'order'
+        sub = self._order().blokbay_subscription_ids
+        sub._run_one(date(2027, 2, 25))
+        so = sub.renewal_order_id
+        self.assertTrue(so.require_payment)
+        self.assertFalse(so.require_signature)
+        so.action_confirm()
+        self.assertEqual(so.state, 'sale')
+        sub._run_one(date(2027, 2, 26))
+        self.assertEqual((sub.payments, sub.renewal_order_id), (1, so))
+        self.assertEqual(sub._open_renewal(), so, "a confirmed but unpaid order can still be paid")
+        tx, _u, _c = self._pay(sub)
+        self._paid(tx)
+        self.assertEqual((sub.payments, sub.renewal_order_id.id), (2, False))
+        self.env.company.blokbay_sub_document = 'invoice'
+
     def test_portal_access(self):
         sub = self._order().blokbay_subscription_ids
         url = sub._pay_url()
