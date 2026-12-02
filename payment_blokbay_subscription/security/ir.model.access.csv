@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_blokbay_subscription_salesman,blokbay.subscription salesman,model_blokbay_subscription,sales_team.group_sale_salesman,1,1,1,0
+access_blokbay_subscription_manager,blokbay.subscription manager,model_blokbay_subscription,sales_team.group_sale_manager,1,1,1,1
+access_blokbay_subscription_account,blokbay.subscription invoicing,model_blokbay_subscription,account.group_account_invoice,1,0,0,0
+access_blokbay_subscription_portal,blokbay.subscription portal,model_blokbay_subscription,base.group_portal,1,0,0,0

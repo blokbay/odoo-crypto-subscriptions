@@ -1,0 +1,759 @@
+# Translation of Odoo module payment_blokbay_subscription.
+# Original texts in English; translations by Blokbay (generic Odoo words from Odoo).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Language: zh_CN\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: Blokbay\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "%(amount)s %(currency)s per %(period)s (plus taxes)"
+msgstr "每%(period)s %(amount)s %(currency)s（另加税费）"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "%(product)s: payment reminder"
+msgstr "%(product)s：付款提醒"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "%(product)s: subscription expired"
+msgstr "%(product)s：订阅已到期"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "%(product)s: subscription suspended"
+msgstr "%(product)s：订阅已暂停"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "%(product)s: your renewal is ready"
+msgstr "%(product)s：您的续订已准备好"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__length
+msgid "0 = until cancelled."
+msgstr "0 = 直到取消。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__access_warning
+msgid "Access warning"
+msgstr "访问警告信息"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_needaction
+msgid "Action Needed"
+msgstr "待处理"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__state__active
+msgid "Active"
+msgstr "有效"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__amount_display
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+msgid "Amount"
+msgstr "金额"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_attachment_count
+msgid "Attachment Count"
+msgstr "附件数量"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__anchor
+msgid "Billing Day"
+msgstr "计费日"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
+msgid "Cancel"
+msgstr "取消"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+msgid "Cancel subscription"
+msgstr "取消订阅"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
+msgid "Cancel this subscription? The open renewal is cancelled too."
+msgstr "取消此订阅？未支付的续订也会被取消。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__state__cancelled
+msgid "Cancelled"
+msgstr "已取消"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Cancelled by the customer."
+msgstr "已由客户取消。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Cancelled by the customer: ends on %s."
+msgstr "已由客户取消：于 %s 结束。"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.actions.act_window,help:payment_blokbay_subscription.action_blokbay_subscriptions
+msgid "Choose a period (week, month or year) in the Sales tab of a product: each confirmed order with that product starts a subscription."
+msgstr "在产品的“销售”标签页中选择周期（周、月或年）：每个包含该产品的已确认订单都会开始一个订阅。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_res_company__blokbay_sub_reminder_days
+msgid "Comma-separated, for example 0,3. Only days before the suspension count."
+msgstr "用逗号分隔，例如 0,3。只计算暂停之前的天数。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model,name:payment_blokbay_subscription.model_res_company
+msgid "Companies"
+msgstr "公司"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__company_id
+msgid "Company"
+msgstr "公司"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__state__done
+msgid "Completed"
+msgstr "已完成"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
+msgid "Create renewal now"
+msgstr "立即创建续订"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_res_company__blokbay_sub_invoice_days
+msgid "Create the Renewal (days before)"
+msgstr "提前创建续订（天数）"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__create_uid
+msgid "Created by"
+msgstr "创建人"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__create_date
+msgid "Created on"
+msgstr "创建日期"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model,name:payment_blokbay_subscription.model_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_account_bank_statement_line__blokbay_subscription_id
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_account_move__blokbay_subscription_id
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_product_product__blokbay_sub_period
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_product_template__blokbay_sub_period
+msgid "Crypto Subscription"
+msgstr "加密货币订阅"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/res_company.py:0
+#: model:ir.actions.server,name:payment_blokbay_subscription.action_blokbay_sub_settings
+msgid "Crypto Subscription Settings"
+msgstr "加密货币订阅设置"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/sale_order.py:0
+#: model:ir.actions.act_window,name:payment_blokbay_subscription.action_blokbay_subscriptions
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_sale_order__blokbay_subscription_count
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_sale_order__blokbay_subscription_ids
+#: model:ir.ui.menu,name:payment_blokbay_subscription.menu_blokbay_sub_settings
+#: model:ir.ui.menu,name:payment_blokbay_subscription.menu_blokbay_subscriptions
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.sale_order_form_blokbay_sub
+msgid "Crypto Subscriptions"
+msgstr "加密货币订阅"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Crypto payments are not available right now."
+msgstr "加密货币付款目前不可用。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/sale_order.py:0
+msgid "Crypto subscription %(name)s created. Next payment: %(date)s."
+msgstr "已创建加密货币订阅 %(name)s。下次付款：%(date)s。"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.product_template_form_blokbay_sub
+msgid "Crypto subscription (Blokbay)"
+msgstr "加密货币订阅（Blokbay）"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_breadcrumbs_blokbay_sub
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_home_blokbay_sub
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
+msgid "Crypto subscriptions"
+msgstr "加密货币订阅"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.res_company_blokbay_sub_form
+msgid "Crypto subscriptions (Blokbay)"
+msgstr "加密货币订阅（Blokbay）"
+
+#. module: payment_blokbay_subscription
+#: model:ir.actions.server,name:payment_blokbay_subscription.cron_blokbay_subscriptions_ir_actions_server
+msgid "Crypto subscriptions: renewals and reminders"
+msgstr "加密货币订阅：续订和提醒"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__currency_id
+msgid "Currency"
+msgstr "币别"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__partner_id
+msgid "Customer"
+msgstr "客户"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__access_url
+msgid "Customer Portal URL"
+msgstr "客户门户网站网址"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_res_company__blokbay_sub_grace_days
+msgid "Days after the due date."
+msgstr "到期日之后的天数。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_res_company__blokbay_sub_expire_days
+msgid "Days after the suspension."
+msgstr "暂停之后的天数。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/res_company.py:0
+msgid "Days must be between 0 and 365."
+msgstr "天数必须在 0 到 365 之间。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__display_name
+msgid "Display Name"
+msgstr "显示名称"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_res_company__blokbay_sub_document
+msgid "Document created for each renewal; the customer pays it with the Pay now link."
+msgstr "每次续订创建的单据；客户通过“立即付款”链接支付。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__state__pending_cancel
+msgid "Ends at Period End"
+msgstr "在周期结束时终止"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+msgid "Ends on"
+msgstr "结束日期"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_res_company__blokbay_sub_expire_days
+msgid "Expire after (days)"
+msgstr "到期前天数（暂停后）"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__state__expired
+msgid "Expired"
+msgstr "过期"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_follower_ids
+msgid "Followers"
+msgstr "关注者"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "关注者（合作伙伴）"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
+msgid "Group By"
+msgstr "分组方式"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__has_message
+msgid "Has Message"
+msgstr "有消息"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__id
+msgid "ID"
+msgstr "ID"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "如果勾选此项，则需要查看新消息。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__message_has_error
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "如果勾选此项， 某些消息将出现发送错误。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__res_company__blokbay_sub_document__invoice
+msgid "Invoice"
+msgstr "发票"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_is_follower
+msgid "Is Follower"
+msgstr "是关注者"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model,name:payment_blokbay_subscription.model_account_move
+msgid "Journal Entry"
+msgstr "日记账分录"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__write_uid
+msgid "Last Updated by"
+msgstr "最后更新人"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__write_date
+msgid "Last Updated on"
+msgstr "上次更新日期"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Manage your subscription"
+msgstr "管理您的订阅"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_has_error
+msgid "Message Delivery error"
+msgstr "消息发送错误"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_ids
+msgid "Messages"
+msgstr "消息"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__period__month
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__product_template__blokbay_sub_period__month
+msgid "Month"
+msgstr "月"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "New"
+msgstr "新建"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__next_date
+msgid "Next Payment"
+msgstr "下次付款"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
+msgid "Next payment"
+msgstr "下次付款"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.actions.act_window,help:payment_blokbay_subscription.action_blokbay_subscriptions
+msgid "No crypto subscriptions yet"
+msgstr "还没有加密货币订阅"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_needaction_counter
+msgid "Number of Actions"
+msgstr "操作数量"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__length
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_product_product__blokbay_sub_length
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_product_template__blokbay_sub_length
+msgid "Number of Payments"
+msgstr "付款次数"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_has_error_counter
+msgid "Number of errors"
+msgstr "错误数量"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "需要采取行动的消息数量"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "发送错误的消息的数量"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/product_template.py:0
+msgid "Number of payments: from 0 to 1000."
+msgstr "付款次数：0 到 1000。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.constraint,message:payment_blokbay_subscription.constraint_blokbay_subscription_sale_line_uniq
+msgid "One subscription per order line."
+msgstr "每个订单行一个订阅。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__renewal_move_id
+msgid "Open Renewal Invoice"
+msgstr "未支付的续订发票"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__renewal_order_id
+msgid "Open Renewal Order"
+msgstr "未支付的续订订单"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__sale_line_id
+msgid "Sales Order Line"
+msgstr "销售订单明细"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__sale_order_id
+msgid "Origin Order"
+msgstr "来源订单"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+msgid "Pay in crypto (USDT, USDC, ETH, BTC or SOL) from your wallet or an exchange. Every click opens a new payment page."
+msgstr "使用加密货币（USDT、USDC、ETH、BTC 或 SOL）从您的钱包或交易所付款。每次点击都会打开新的付款页面。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
+msgid "Pay now"
+msgstr "立即付款"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_home_blokbay_sub
+msgid "Pay renewals in crypto or cancel"
+msgstr "用加密货币支付续订或取消"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.sale_order_portal_blokbay_enterprise
+msgid "Pay the renewal in crypto"
+msgstr "用加密货币支付续订"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model,name:payment_blokbay_subscription.model_payment_transaction
+msgid "Payment Transaction"
+msgstr "付款交易"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__payments
+msgid "Payments Received"
+msgstr "已收款次数"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_product_product__blokbay_sub_length
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_product_template__blokbay_sub_length
+msgid "Payments in total, the first one included. 0 = until cancelled."
+msgstr "付款总次数，包括第一次。0 = 直到取消。"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+msgid "Payments received"
+msgstr "已收款次数"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.res_company_blokbay_sub_form
+msgid "Payments use the keys and the webhook of the Blokbay payment provider: no other webhook is needed."
+msgstr "付款使用 Blokbay 支付服务商的密钥和 webhook：无需其他 webhook。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__period
+msgid "Period"
+msgstr "期间"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__access_url
+msgid "Portal Access URL"
+msgstr "门户网站访问网址"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model,name:payment_blokbay_subscription.model_product_template
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__product_id
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
+msgid "Product"
+msgstr "产品"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__quantity
+msgid "Quantity"
+msgstr "数量"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__rating_ids
+msgid "Ratings"
+msgstr "Ratings"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
+msgid "Reactivate"
+msgstr "重新激活"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__name
+msgid "Reference"
+msgstr "参考号"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__reminders
+msgid "Reminders"
+msgstr "提醒"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_res_company__blokbay_sub_reminder_days
+msgid "Reminders (days after the due date)"
+msgstr "提醒（到期日之后的天数）"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/res_company.py:0
+msgid "Reminders: whole numbers separated by commas, for example 0,3."
+msgstr "提醒：用逗号分隔的整数，例如 0,3。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Renewal %(doc)s paid. Next payment: %(date)s."
+msgstr "续订 %(doc)s 已支付。下次付款：%(date)s。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Renewal %(name)s is waiting for payment: %(amount)s."
+msgstr "续订 %(name)s 等待付款：%(amount)s。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_res_company__blokbay_sub_document
+msgid "Renewal Document"
+msgstr "续订单据"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__move_ids
+msgid "Renewal Invoices"
+msgstr "续订发票"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__order_ids
+msgid "Renewal Orders"
+msgstr "续订订单"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
+msgid "Renewal invoices"
+msgstr "续订发票"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_sale_order__blokbay_subscription_id
+msgid "Renewal of"
+msgstr "续订自"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
+msgid "Renewal orders"
+msgstr "续订订单"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.res_company_blokbay_sub_form
+msgid "Renewals are checked once a day. Each email has a Pay now link that always opens a valid Blokbay payment page."
+msgstr "每天检查一次续订。每封邮件都有“立即付款”链接，始终打开有效的 Blokbay 付款页面。"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
+msgid "Running"
+msgstr "运行中"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "短信发送错误"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model,name:payment_blokbay_subscription.model_sale_order
+msgid "Sales Order"
+msgstr "销售订单"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__res_company__blokbay_sub_document__order
+msgid "Sales order"
+msgstr "销售订单"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__access_token
+msgid "Security Token"
+msgstr "安全令牌"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
+msgid "Send reminder"
+msgstr "发送提醒"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_product_product__blokbay_sub_period
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_product_template__blokbay_sub_period
+msgid "Sold as a subscription renewed every week, month or year. Each renewal is paid by the customer in crypto with a Pay now link (no automatic charge)."
+msgstr "作为每周、每月或每年续订的订阅出售。客户通过“立即付款”链接用加密货币支付每次续订（无自动扣款）。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__start_date
+msgid "Start Date"
+msgstr "开始日期"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__state
+msgid "State"
+msgstr "状态"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
+msgid "Status"
+msgstr "状态"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
+msgid "Subscription"
+msgstr "订阅"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_res_company__blokbay_sub_grace_days
+msgid "Suspend after (days)"
+msgstr "暂停前天数"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__state__suspended
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
+msgid "Suspended"
+msgstr "已暂停"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__suspended_date
+msgid "Suspended on"
+msgstr "暂停于"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__tax_ids
+msgid "Taxes"
+msgstr "税项"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+msgid "The crypto payment could not be started. Try again in a few minutes."
+msgstr "无法发起加密货币付款。请几分钟后再试。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "The currency of the subscription is %s: check the pricelist of the customer."
+msgstr "订阅的货币是 %s：请检查客户的价格表。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "The next payment of your subscription %(name)s (%(product)s) is due on %(date)s: %(amount)s. Pay in crypto (USDT, USDC, ETH, BTC or SOL) from your wallet or an exchange."
+msgstr "您的订阅 %(name)s（%(product)s）的下次付款于 %(date)s 到期：%(amount)s。请使用加密货币（USDT、USDC、ETH、BTC 或 SOL）从您的钱包或交易所付款。"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.product_template_form_blokbay_sub
+msgid "The order is the first payment. Before each due date the customer receives a renewal with a Pay now link (USDT, USDC, ETH, BTC or SOL). Nothing is charged automatically."
+msgstr "订单就是第一次付款。每个到期日之前，客户都会收到带有“立即付款”链接的续订（USDT、USDC、ETH、BTC 或 SOL）。不会自动扣款。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "The payment of your subscription %(name)s (%(product)s), due on %(date)s, has not arrived yet: %(amount)s."
+msgstr "您的订阅 %(name)s（%(product)s）于 %(date)s 到期的付款尚未到账：%(amount)s。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "There is nothing to pay for this subscription."
+msgstr "此订阅没有需要支付的款项。"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__price_unit
+msgid "Unit Price"
+msgstr "单价"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
+msgid "Waiting for payment"
+msgstr "等待付款"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__website_message_ids
+msgid "Website Messages"
+msgstr "网站消息"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__website_message_ids
+msgid "Website communication history"
+msgstr "网站沟通记录"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__period__week
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__product_template__blokbay_sub_period__week
+msgid "Week"
+msgstr "周"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__period__year
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__product_template__blokbay_sub_period__year
+msgid "Year"
+msgstr "年"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
+msgid "You have no crypto subscriptions."
+msgstr "您没有加密货币订阅。"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+msgid "You keep it until the end of the period already paid."
+msgstr "您可以保留到已付费周期结束。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Your subscription %(name)s (%(product)s) has expired because the renewal was not paid."
+msgstr "您的订阅 %(name)s（%(product)s）已到期，因为续订未支付。"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Your subscription %(name)s (%(product)s) is suspended because the payment due on %(date)s has not arrived. Pay now to start again."
+msgstr "您的订阅 %(name)s（%(product)s）已暂停，因为 %(date)s 到期的付款未到账。立即付款即可恢复。"

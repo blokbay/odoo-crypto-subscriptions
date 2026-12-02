@@ -1,0 +1,759 @@
+# Translation of Odoo module payment_blokbay_subscription.
+# Original texts in English; translations by Blokbay (generic Odoo words from Odoo).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Language: tr\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: Blokbay\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "%(amount)s %(currency)s per %(period)s (plus taxes)"
+msgstr "Her %(period)s %(amount)s %(currency)s (vergiler hariç)"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "%(product)s: payment reminder"
+msgstr "%(product)s: ödeme hatırlatması"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "%(product)s: subscription expired"
+msgstr "%(product)s: abonelik sona erdi"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "%(product)s: subscription suspended"
+msgstr "%(product)s: abonelik askıya alındı"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "%(product)s: your renewal is ready"
+msgstr "%(product)s: yenilemeniz hazır"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__length
+msgid "0 = until cancelled."
+msgstr "0 = iptal edilene kadar."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__access_warning
+msgid "Access warning"
+msgstr "Erişim uyarısı"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_needaction
+msgid "Action Needed"
+msgstr "Aksiyon Gerekiyor"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__state__active
+msgid "Active"
+msgstr "Etkin"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__amount_display
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+msgid "Amount"
+msgstr "Tutar"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_attachment_count
+msgid "Attachment Count"
+msgstr "Ek Sayısı"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__anchor
+msgid "Billing Day"
+msgstr "Faturalama günü"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
+msgid "Cancel"
+msgstr "İptal"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+msgid "Cancel subscription"
+msgstr "Aboneliği iptal et"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
+msgid "Cancel this subscription? The open renewal is cancelled too."
+msgstr "Bu abonelik iptal edilsin mi? Açık yenileme de iptal edilir."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__state__cancelled
+msgid "Cancelled"
+msgstr "İptal Edildi"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Cancelled by the customer."
+msgstr "Müşteri tarafından iptal edildi."
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Cancelled by the customer: ends on %s."
+msgstr "Müşteri tarafından iptal edildi: %s tarihinde sona erer."
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.actions.act_window,help:payment_blokbay_subscription.action_blokbay_subscriptions
+msgid "Choose a period (week, month or year) in the Sales tab of a product: each confirmed order with that product starts a subscription."
+msgstr "Bir ürünün Satış sekmesinde bir dönem (hafta, ay veya yıl) seçin: o ürünü içeren her onaylı sipariş bir abonelik başlatır."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_res_company__blokbay_sub_reminder_days
+msgid "Comma-separated, for example 0,3. Only days before the suspension count."
+msgstr "Virgülle ayrılmış, örneğin 0,3. Yalnızca askıya almadan önceki günler sayılır."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model,name:payment_blokbay_subscription.model_res_company
+msgid "Companies"
+msgstr "Şirketler"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__company_id
+msgid "Company"
+msgstr "Firma"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__state__done
+msgid "Completed"
+msgstr "Tamamlandı"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
+msgid "Create renewal now"
+msgstr "Yenilemeyi şimdi oluştur"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_res_company__blokbay_sub_invoice_days
+msgid "Create the Renewal (days before)"
+msgstr "Yenilemeyi oluştur (kaç gün önce)"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__create_uid
+msgid "Created by"
+msgstr "Tarafından oluşturuldu"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__create_date
+msgid "Created on"
+msgstr "Oluşturuldu"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model,name:payment_blokbay_subscription.model_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_account_bank_statement_line__blokbay_subscription_id
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_account_move__blokbay_subscription_id
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_product_product__blokbay_sub_period
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_product_template__blokbay_sub_period
+msgid "Crypto Subscription"
+msgstr "Kripto abonelik"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/res_company.py:0
+#: model:ir.actions.server,name:payment_blokbay_subscription.action_blokbay_sub_settings
+msgid "Crypto Subscription Settings"
+msgstr "Kripto abonelik ayarları"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/sale_order.py:0
+#: model:ir.actions.act_window,name:payment_blokbay_subscription.action_blokbay_subscriptions
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_sale_order__blokbay_subscription_count
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_sale_order__blokbay_subscription_ids
+#: model:ir.ui.menu,name:payment_blokbay_subscription.menu_blokbay_sub_settings
+#: model:ir.ui.menu,name:payment_blokbay_subscription.menu_blokbay_subscriptions
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.sale_order_form_blokbay_sub
+msgid "Crypto Subscriptions"
+msgstr "Kripto abonelikler"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Crypto payments are not available right now."
+msgstr "Kripto ödemeler şu anda kullanılamıyor."
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/sale_order.py:0
+msgid "Crypto subscription %(name)s created. Next payment: %(date)s."
+msgstr "Kripto abonelik %(name)s oluşturuldu. Sonraki ödeme: %(date)s."
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.product_template_form_blokbay_sub
+msgid "Crypto subscription (Blokbay)"
+msgstr "Kripto abonelik (Blokbay)"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_breadcrumbs_blokbay_sub
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_home_blokbay_sub
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
+msgid "Crypto subscriptions"
+msgstr "Kripto abonelikler"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.res_company_blokbay_sub_form
+msgid "Crypto subscriptions (Blokbay)"
+msgstr "Kripto abonelikler (Blokbay)"
+
+#. module: payment_blokbay_subscription
+#: model:ir.actions.server,name:payment_blokbay_subscription.cron_blokbay_subscriptions_ir_actions_server
+msgid "Crypto subscriptions: renewals and reminders"
+msgstr "Kripto abonelikler: yenilemeler ve hatırlatmalar"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__currency_id
+msgid "Currency"
+msgstr "Kur"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__partner_id
+msgid "Customer"
+msgstr "Müşteri"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__access_url
+msgid "Customer Portal URL"
+msgstr "Müşteri Portal URL"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_res_company__blokbay_sub_grace_days
+msgid "Days after the due date."
+msgstr "Vade tarihinden sonraki gün sayısı."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_res_company__blokbay_sub_expire_days
+msgid "Days after the suspension."
+msgstr "Askıya almadan sonraki gün sayısı."
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/res_company.py:0
+msgid "Days must be between 0 and 365."
+msgstr "Gün sayısı 0 ile 365 arasında olmalıdır."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__display_name
+msgid "Display Name"
+msgstr "İsim Göster"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_res_company__blokbay_sub_document
+msgid "Document created for each renewal; the customer pays it with the Pay now link."
+msgstr "Her yenileme için oluşturulan belge; müşteri bunu Şimdi öde bağlantısıyla öder."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__state__pending_cancel
+msgid "Ends at Period End"
+msgstr "Dönem sonunda biter"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+msgid "Ends on"
+msgstr "Bitiş tarihi"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_res_company__blokbay_sub_expire_days
+msgid "Expire after (days)"
+msgstr "Şu kadar gün sonra sona erer"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__state__expired
+msgid "Expired"
+msgstr "Süresi Doldu"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_follower_ids
+msgid "Followers"
+msgstr "Takipçiler"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Takipçiler (İş ortakları)"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
+msgid "Group By"
+msgstr "Grupla"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__has_message
+msgid "Has Message"
+msgstr "Mesaj Var"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__id
+msgid "ID"
+msgstr "ID"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "İşaretliyse, yeni mesajlar dikkatinize sunulacak."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__message_has_error
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "İşaretliyse, bazı mesajlar gönderi hatası içermektedir."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__res_company__blokbay_sub_document__invoice
+msgid "Invoice"
+msgstr "Fatura"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_is_follower
+msgid "Is Follower"
+msgstr "Takipçi mi"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model,name:payment_blokbay_subscription.model_account_move
+msgid "Journal Entry"
+msgstr "Yevmiye Kaydı"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__write_uid
+msgid "Last Updated by"
+msgstr "Son Güncelleyen"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__write_date
+msgid "Last Updated on"
+msgstr "Son Güncelleme"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Manage your subscription"
+msgstr "Aboneliğinizi yönetin"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_has_error
+msgid "Message Delivery error"
+msgstr "Mesaj Teslim hatası"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_ids
+msgid "Messages"
+msgstr "Mesajlar"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__period__month
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__product_template__blokbay_sub_period__month
+msgid "Month"
+msgstr "Ay"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "New"
+msgstr "Yeni"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__next_date
+msgid "Next Payment"
+msgstr "Sonraki ödeme"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
+msgid "Next payment"
+msgstr "Sonraki ödeme"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.actions.act_window,help:payment_blokbay_subscription.action_blokbay_subscriptions
+msgid "No crypto subscriptions yet"
+msgstr "Henüz kripto abonelik yok"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Aksiyon Sayısı"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__length
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_product_product__blokbay_sub_length
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_product_template__blokbay_sub_length
+msgid "Number of Payments"
+msgstr "Ödeme sayısı"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_has_error_counter
+msgid "Number of errors"
+msgstr "Hata adedi"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "İşlem gerektiren mesaj sayısı"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Teslimat hatası olan mesaj adedi"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/product_template.py:0
+msgid "Number of payments: from 0 to 1000."
+msgstr "Ödeme sayısı: 0 ile 1000 arası."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.constraint,message:payment_blokbay_subscription.constraint_blokbay_subscription_sale_line_uniq
+msgid "One subscription per order line."
+msgstr "Sipariş satırı başına bir abonelik."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__renewal_move_id
+msgid "Open Renewal Invoice"
+msgstr "Açık yenileme faturası"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__renewal_order_id
+msgid "Open Renewal Order"
+msgstr "Açık yenileme siparişi"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__sale_line_id
+msgid "Sales Order Line"
+msgstr "Satış Sipariş Satırı"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__sale_order_id
+msgid "Origin Order"
+msgstr "Kaynak sipariş"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+msgid "Pay in crypto (USDT, USDC, ETH, BTC or SOL) from your wallet or an exchange. Every click opens a new payment page."
+msgstr "Cüzdanınızdan veya bir borsadan kripto (USDT, USDC, ETH, BTC veya SOL) ile ödeyin. Her tıklama yeni bir ödeme sayfası açar."
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
+msgid "Pay now"
+msgstr "Şimdi öde"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_home_blokbay_sub
+msgid "Pay renewals in crypto or cancel"
+msgstr "Yenilemeleri kriptoyla öde veya iptal et"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.sale_order_portal_blokbay_enterprise
+msgid "Pay the renewal in crypto"
+msgstr "Yenilemeyi kriptoyla öde"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model,name:payment_blokbay_subscription.model_payment_transaction
+msgid "Payment Transaction"
+msgstr "Ödeme İşlemi"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__payments
+msgid "Payments Received"
+msgstr "Alınan ödemeler"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_product_product__blokbay_sub_length
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_product_template__blokbay_sub_length
+msgid "Payments in total, the first one included. 0 = until cancelled."
+msgstr "İlki dahil toplam ödeme sayısı. 0 = iptal edilene kadar."
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+msgid "Payments received"
+msgstr "Alınan ödemeler"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.res_company_blokbay_sub_form
+msgid "Payments use the keys and the webhook of the Blokbay payment provider: no other webhook is needed."
+msgstr "Ödemeler, Blokbay ödeme sağlayıcısının anahtarlarını ve webhook'unu kullanır: başka bir webhook gerekmez."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__period
+msgid "Period"
+msgstr "Dönem"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__access_url
+msgid "Portal Access URL"
+msgstr "Portal Erişim URL"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model,name:payment_blokbay_subscription.model_product_template
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__product_id
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
+msgid "Product"
+msgstr "Ürün"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__quantity
+msgid "Quantity"
+msgstr "Miktar"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__rating_ids
+msgid "Ratings"
+msgstr "Değerlendirmeler"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
+msgid "Reactivate"
+msgstr "Yeniden etkinleştir"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__name
+msgid "Reference"
+msgstr "Referans"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__reminders
+msgid "Reminders"
+msgstr "Hatırlatmalar"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_res_company__blokbay_sub_reminder_days
+msgid "Reminders (days after the due date)"
+msgstr "Hatırlatmalar (vade tarihinden sonraki günler)"
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/res_company.py:0
+msgid "Reminders: whole numbers separated by commas, for example 0,3."
+msgstr "Hatırlatmalar: virgülle ayrılmış tam sayılar, örneğin 0,3."
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Renewal %(doc)s paid. Next payment: %(date)s."
+msgstr "Yenileme %(doc)s ödendi. Sonraki ödeme: %(date)s."
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Renewal %(name)s is waiting for payment: %(amount)s."
+msgstr "%(name)s yenilemesi ödeme bekliyor: %(amount)s."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_res_company__blokbay_sub_document
+msgid "Renewal Document"
+msgstr "Yenileme belgesi"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__move_ids
+msgid "Renewal Invoices"
+msgstr "Yenileme faturaları"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__order_ids
+msgid "Renewal Orders"
+msgstr "Yenileme siparişleri"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
+msgid "Renewal invoices"
+msgstr "Yenileme faturaları"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_sale_order__blokbay_subscription_id
+msgid "Renewal of"
+msgstr "Yenilenen abonelik"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
+msgid "Renewal orders"
+msgstr "Yenileme siparişleri"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.res_company_blokbay_sub_form
+msgid "Renewals are checked once a day. Each email has a Pay now link that always opens a valid Blokbay payment page."
+msgstr "Yenilemeler günde bir kez kontrol edilir. Her e-postada her zaman geçerli bir Blokbay ödeme sayfası açan Şimdi öde bağlantısı bulunur."
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
+msgid "Running"
+msgstr "Devam Eden"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "SMS İleti hatası"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model,name:payment_blokbay_subscription.model_sale_order
+msgid "Sales Order"
+msgstr "Satış siparişi"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__res_company__blokbay_sub_document__order
+msgid "Sales order"
+msgstr "Satış siparişi"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__access_token
+msgid "Security Token"
+msgstr "Güvenlik Token"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_form
+msgid "Send reminder"
+msgstr "Hatırlatma gönder"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_product_product__blokbay_sub_period
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_product_template__blokbay_sub_period
+msgid "Sold as a subscription renewed every week, month or year. Each renewal is paid by the customer in crypto with a Pay now link (no automatic charge)."
+msgstr "Her hafta, ay veya yıl yenilenen bir abonelik olarak satılır. Müşteri her yenilemeyi Şimdi öde bağlantısıyla kriptoyla öder (otomatik tahsilat yok)."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__start_date
+msgid "Start Date"
+msgstr "Başlama Tarihi"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__state
+msgid "State"
+msgstr "Durumu"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
+msgid "Status"
+msgstr "Durumu"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
+msgid "Subscription"
+msgstr "Abonelik"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_res_company__blokbay_sub_grace_days
+msgid "Suspend after (days)"
+msgstr "Şu kadar gün sonra askıya al"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__state__suspended
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
+msgid "Suspended"
+msgstr "Askıda"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__suspended_date
+msgid "Suspended on"
+msgstr "Askıya alındığı tarih"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__tax_ids
+msgid "Taxes"
+msgstr "Vergiler"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+msgid "The crypto payment could not be started. Try again in a few minutes."
+msgstr "Kripto ödeme başlatılamadı. Birkaç dakika sonra tekrar deneyin."
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "The currency of the subscription is %s: check the pricelist of the customer."
+msgstr "Aboneliğin para birimi %s: müşterinin fiyat listesini kontrol edin."
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "The next payment of your subscription %(name)s (%(product)s) is due on %(date)s: %(amount)s. Pay in crypto (USDT, USDC, ETH, BTC or SOL) from your wallet or an exchange."
+msgstr "%(name)s (%(product)s) aboneliğinizin sonraki ödemesinin vadesi %(date)s: %(amount)s. Cüzdanınızdan veya bir borsadan kripto (USDT, USDC, ETH, BTC veya SOL) ile ödeyin."
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.product_template_form_blokbay_sub
+msgid "The order is the first payment. Before each due date the customer receives a renewal with a Pay now link (USDT, USDC, ETH, BTC or SOL). Nothing is charged automatically."
+msgstr "Sipariş ilk ödemedir. Her vade tarihinden önce müşteri Şimdi öde bağlantılı bir yenileme alır (USDT, USDC, ETH, BTC veya SOL). Hiçbir şey otomatik olarak tahsil edilmez."
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "The payment of your subscription %(name)s (%(product)s), due on %(date)s, has not arrived yet: %(amount)s."
+msgstr "%(name)s (%(product)s) aboneliğinizin %(date)s vadeli ödemesi henüz gelmedi: %(amount)s."
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "There is nothing to pay for this subscription."
+msgstr "Bu abonelik için ödenecek bir şey yok."
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__price_unit
+msgid "Unit Price"
+msgstr "Birim Fiyat"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.blokbay_subscription_search
+msgid "Waiting for payment"
+msgstr "Ödeme bekleniyor"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,field_description:payment_blokbay_subscription.field_blokbay_subscription__website_message_ids
+msgid "Website Messages"
+msgstr "Websitesi Mesajları"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields,help:payment_blokbay_subscription.field_blokbay_subscription__website_message_ids
+msgid "Website communication history"
+msgstr "Websitesi iletişim geçmişi"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__period__week
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__product_template__blokbay_sub_period__week
+msgid "Week"
+msgstr "Hafta"
+
+#. module: payment_blokbay_subscription
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__blokbay_subscription__period__year
+#: model:ir.model.fields.selection,name:payment_blokbay_subscription.selection__product_template__blokbay_sub_period__year
+msgid "Year"
+msgstr "Yıl"
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscriptions
+msgid "You have no crypto subscriptions."
+msgstr "Kripto aboneliğiniz yok."
+
+#. module: payment_blokbay_subscription
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_subscription.portal_my_subscription
+msgid "You keep it until the end of the period already paid."
+msgstr "Zaten ödenmiş dönemin sonuna kadar devam eder."
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Your subscription %(name)s (%(product)s) has expired because the renewal was not paid."
+msgstr "Yenileme ödenmediği için %(name)s (%(product)s) aboneliğiniz sona erdi."
+
+#. module: payment_blokbay_subscription
+#. odoo-python
+#: code:addons/payment_blokbay_subscription/models/subscription.py:0
+msgid "Your subscription %(name)s (%(product)s) is suspended because the payment due on %(date)s has not arrived. Pay now to start again."
+msgstr "%(date)s vadeli ödeme gelmediği için %(name)s (%(product)s) aboneliğiniz askıya alındı. Yeniden başlatmak için şimdi ödeyin."

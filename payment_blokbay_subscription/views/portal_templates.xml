@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <template id="portal_my_home_blokbay_sub" name="Crypto subscriptions in the portal" inherit_id="portal.portal_my_home" priority="40">
+        <xpath expr="//div[hasclass('o_portal_docs')]" position="before">
+            <t t-set="portal_client_category_enable" t-value="True"/>
+        </xpath>
+        <div id="portal_client_category" position="inside">
+            <t t-call="portal.portal_docs_entry">
+                <t t-set="icon" t-value="'/payment_blokbay_subscription/static/description/icon.png'"/>
+                <t t-set="title">Crypto subscriptions</t>
+                <t t-set="url" t-value="'/my/crypto-subscriptions'"/>
+                <t t-set="text">Pay renewals in crypto or cancel</t>
+                <t t-set="placeholder_count" t-value="'blokbay_subscription_count'"/>
+            </t>
+        </div>
+    </template>
+
+    <template id="portal_breadcrumbs_blokbay_sub" inherit_id="portal.portal_breadcrumbs" name="Crypto subscriptions breadcrumbs">
+        <xpath expr="//ol[hasclass('o_portal_submenu')]" position="inside">
+            <li t-if="page_name == 'blokbay_subscriptions'" class="breadcrumb-item active">Crypto subscriptions</li>
+            <li t-if="page_name == 'blokbay_subscription'" class="breadcrumb-item"><a href="/my/crypto-subscriptions">Crypto subscriptions</a></li>
+            <li t-if="page_name == 'blokbay_subscription'" class="breadcrumb-item active"><t t-out="sub.name"/></li>
+        </xpath>
+    </template>
+
+    <template id="portal_subscription_state" name="Crypto subscription status">
+        <span t-attf-class="badge #{'text-bg-success' if sub.state == 'active' else 'text-bg-danger' if sub.state == 'suspended' else 'text-bg-warning' if sub.state == 'pending_cancel' else 'text-bg-secondary'}">
+            <t t-out="dict(sub._fields['state']._description_selection(sub.env)).get(sub.state)"/>
+        </span>
+    </template>
+
+    <template id="portal_my_subscriptions" name="My crypto subscriptions">
+        <t t-call="portal.portal_layout">
+            <t t-set="breadcrumbs_searchbar" t-value="True"/>
+            <t t-call="portal.portal_searchbar"><t t-set="title">Crypto subscriptions</t></t>
+            <p t-if="not subscriptions" class="alert alert-info mt-3">You have no crypto subscriptions.</p>
+            <t t-if="subscriptions" t-call="portal.portal_table">
+                <thead>
+                    <tr><th>Subscription</th><th>Product</th><th>Next payment</th><th>Status</th><th/></tr>
+                </thead>
+                <tbody>
+                    <tr t-foreach="subscriptions" t-as="sub">
+                        <td><a t-att-href="sub.get_portal_url()" t-out="sub.name"/></td>
+                        <td t-out="sub.product_id.display_name"/>
+                        <td><span t-if="sub.state in ('active', 'suspended', 'pending_cancel')" t-field="sub.next_date"/></td>
+                        <td><t t-call="payment_blokbay_subscription.portal_subscription_state"/></td>
+                        <td class="text-end"><a t-if="sub._open_renewal()" class="btn btn-sm btn-primary" t-att-href="'/my/crypto-subscriptions/%s/pay?access_token=%s' % (sub.id, sub._portal_ensure_token())">Pay now</a></td>
+                    </tr>
+                </tbody>
+            </t>
+        </t>
+    </template>
+
+    <template id="portal_my_subscription" name="My crypto subscription">
+        <t t-call="portal.portal_layout">
+            <t t-set="o_portal_fullwidth_alert" t-value="True"/>
+            <div class="card mt-3">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <h4 class="mb-0"><t t-out="sub.name"/> - <t t-out="sub.product_id.display_name"/></h4>
+                    <t t-call="payment_blokbay_subscription.portal_subscription_state"/>
+                </div>
+                <div class="card-body">
+                    <div t-if="error" class="alert alert-warning">The crypto payment could not be started. Try again in a few minutes.</div>
+                    <dl class="row mb-0">
+                        <dt class="col-sm-4">Amount</dt><dd class="col-sm-8" t-out="sub.amount_display"/>
+                        <dt class="col-sm-4">Payments received</dt>
+                        <dd class="col-sm-8"><t t-out="sub.payments"/><t t-if="sub.length"> / <t t-out="sub.length"/></t></dd>
+                        <t t-if="sub.state in ('active', 'suspended', 'pending_cancel')">
+                            <dt class="col-sm-4" t-if="sub.state != 'pending_cancel'">Next payment</dt>
+                            <dt class="col-sm-4" t-else="">Ends on</dt>
+                            <dd class="col-sm-8"><span t-field="sub.next_date"/></dd>
+                        </t>
+                    </dl>
+                    <div t-if="renewal" class="mt-3 p-3 border rounded">
+                        <p class="mb-2 fw-bold" t-out="sub._portal_renewal_text(renewal)"/>
+                        <a class="btn btn-primary" t-att-href="'/my/crypto-subscriptions/%s/pay?access_token=%s' % (sub.id, sub._portal_ensure_token())">Pay now</a>
+                        <p class="small text-muted mt-2 mb-0">Pay in crypto (USDT, USDC, ETH, BTC or SOL) from your wallet or an exchange. Every click opens a new payment page.</p>
+                    </div>
+                    <form t-if="sub.state in ('active', 'suspended')" class="mt-4" method="post" t-attf-action="/my/crypto-subscriptions/#{sub.id}/cancel">
+                        <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                        <input type="hidden" name="access_token" t-att-value="sub._portal_ensure_token()"/>
+                        <button type="submit" class="btn btn-outline-danger btn-sm" onclick="return confirm(this.dataset.q)" data-q="Cancel this subscription?">Cancel subscription</button>
+                        <span class="small text-muted ms-2" t-if="sub.state == 'active'">You keep it until the end of the period already paid.</span>
+                    </form>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="sale_order_portal_blokbay_enterprise" name="Pay an Odoo subscription in crypto" inherit_id="sale.sale_order_portal_template">
+        <xpath expr="//div[@id='sale_order_sidebar_button']" position="inside">
+            <t t-set="blokbay_inv" t-value="sale_order._blokbay_enterprise_invoice()"/>
+            <a t-if="blokbay_inv" role="button" class="btn btn-secondary" t-att-href="'/my/orders/%s/blokbay-pay?access_token=%s' % (sale_order.id, sale_order._portal_ensure_token())">Pay the renewal in crypto</a>
+        </xpath>
+    </template>
+</odoo>
